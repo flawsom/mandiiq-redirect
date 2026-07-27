@@ -1,9 +1,8 @@
 {
-  "redirects": [
+  "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "https://flawsom.github.io/MandiIQ/$1",
-      "permanent": true
+      "destination": "https://flawsom.github.io/MandiIQ/$1"
     }
   ]
 }
